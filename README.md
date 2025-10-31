@@ -20,6 +20,8 @@ Easily add, manage, and delete your daily tasks — all directly from your brows
 ### Load the built folder as your extension
 
 1. Open **Chrome** or **Brave** and go to:
+   ```bash
+   Settings -> Extensions -> Manage Extension
 2. Enable **Developer Mode** (toggle in the top-right corner).  
 3. Click **Load unpacked**.  
 4. Select the **dist** (or **build**) folder .  
